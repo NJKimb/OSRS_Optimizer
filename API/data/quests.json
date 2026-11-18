@@ -4218,7 +4218,9 @@
       "boostable_skills": [],
       "quest_points": 0
     },
-    "xp_rewards": {}
+    "xp_rewards": {
+      "construction": 400
+    }
   },
   {
     "id": "A Porcine of Interest",
@@ -5236,6 +5238,79 @@
     "xp_rewards": {
       "fletching": 250,
       "hunter": 1000
+    }
+  },
+  {
+    "id": "A New Leaf",
+    "name": "A New Leaf",
+    "quest_points": 2,
+    "difficulty": "Intermediate",
+    "length": "short",
+    "requirements": {
+      "quests": [
+        "Priest in Peril"
+      ],
+      "skills": {
+        "farming": 45,
+        "cooking": 35,
+        "herblore": 32
+      },
+      "boostable_skills": [],
+      "quest_points": 0
+    },
+    "xp_rewards": {
+      "cooking": 2000,
+      "herblore": 2000,
+      "farming": 10000
+    }
+  },
+  {
+    "id": "Rag and Bone Man III",
+    "name": "Rag and Bone Man III",
+    "quest_points": 3,
+    "difficulty": "Experienced",
+    "length": "medium",
+    "requirements": {
+      "quests": [
+        "Rag and Bone Man II",
+        "Rag and Bone Man I",
+        "Skippy and the Mogres",
+        "Creature of Fenkenstrain",
+        "Dragon Slayer I",
+        "The Great Brain Robbery",
+        "Cabin Fever",
+        "Pirate's Treasure",
+        "Rum Deal",
+        "Priest in Peril",
+        "Zogre Flesh Eaters",
+        "Big Chompy Bird Hunting",
+        "Jungle Potion",
+        "Recipe for Disaster/Freeing Pirate Pete",
+        "Recipe for Disaster/Another Cook's Quest",
+        "Cook's Assistant",
+        "Defender of Varrock",
+        "Shield of Arrav",
+        "Temple of Ikov",
+        "Below Ice Mountain",
+        "Family Crest",
+        "Garden of Tranquillity",
+        "The Restless Ghost",
+        "What Lies Below",
+        "Rune Mysteries",
+        "Romeo & Juliet",
+        "Demon Slayer",
+        "Tower of Life",
+        "A Soul's Bane"
+      ],
+      "skills": {
+        "slayer": 58
+      },
+      "boostable_skills": [],
+      "quest_points": 0
+    },
+    "xp_rewards": {
+      "prayer": 10000,
+      "slayer": 10000
     }
   }
 ]
