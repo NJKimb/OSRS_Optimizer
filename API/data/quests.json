@@ -5049,6 +5049,47 @@
     "xp_rewards": {}
   },
   {
+    "id": "The Graveyard",
+    "name": "The Graveyard",
+    "quest_points": 3,
+    "difficulty": "Master",
+    "length": "medium",
+    "requirements": {
+      "quests": [
+        "The Fremennik Exiles",
+        "The Fremennik Isles",
+        "The Fremennik Trials",
+        "Lunar Diplomacy",
+        "Lost City",
+        "Rune Mysteries",
+        "Shilo Village",
+        "Jungle Potion",
+        "Druidic Ritual",
+        "Mountain Daughter",
+        "Heroes' Quest",
+        "Dragon Slayer I",
+        "Merlin's Crystal",
+        "Shield of Arrav",
+        "Olaf's Quest",
+        "Pandemonium"
+      ],
+      "skills": {
+        "sailing": 65,
+        "agility": 65,
+        "woodcutting": 56,
+        "fletching": 54
+      },
+      "boostable_skills": [],
+      "quest_points": 0
+    },
+    "xp_rewards": {
+      "fletching": 10000,
+      "agility": 35000,
+      "runecraft": 15000,
+      "sailing": 35000
+    }
+  },
+  {
     "id": "Fallen From Grace",
     "name": "Fallen From Grace",
     "quest_points": 2,
