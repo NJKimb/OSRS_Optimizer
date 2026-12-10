@@ -5154,6 +5154,26 @@
     }
   },
   {
+    "id": "Fool's Gold",
+    "name": "Fool's Gold",
+    "quest_points": 0,
+    "difficulty": "Master",
+    "length": "very long",
+    "requirements": {
+      "quests": [
+        "Beneath Cursed Sands",
+        "Contact!",
+        "Prince Ali Rescue",
+        "Icthlarin's Little Helper",
+        "Gertrude's Cat"
+      ],
+      "skills": {},
+      "boostable_skills": [],
+      "quest_points": 0
+    },
+    "xp_rewards": {}
+  },
+  {
     "id": "The Fractured Archive (miniquest)",
     "name": "The Fractured Archive (miniquest)",
     "quest_points": 0,
