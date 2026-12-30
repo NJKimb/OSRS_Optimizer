@@ -115,9 +115,7 @@
       "boostable_skills": [],
       "quest_points": 0
     },
-    "xp_rewards": {
-      "attack": 4825
-    }
+    "xp_rewards": {}
   },
   {
     "id": "Imp Catcher",
@@ -366,7 +364,6 @@
       "quest_points": 55
     },
     "xp_rewards": {
-      "attack": 3075,
       "defence": 3075,
       "strength": 3075,
       "hitpoints": 3075,
@@ -551,9 +548,7 @@
       "boostable_skills": [],
       "quest_points": 0
     },
-    "xp_rewards": {
-      "attack": 11450
-    }
+    "xp_rewards": {}
   },
   {
     "id": "Fight Arena",
@@ -568,7 +563,6 @@
       "quest_points": 0
     },
     "xp_rewards": {
-      "attack": 12175,
       "thieving": 2175
     }
   },
@@ -653,7 +647,6 @@
       "quest_points": 0
     },
     "xp_rewards": {
-      "attack": 13750,
       "strength": 13750
     }
   },
@@ -694,7 +687,6 @@
       "quest_points": 0
     },
     "xp_rewards": {
-      "attack": 18400,
       "magic": 2150,
       "agility": 7900
     }
@@ -719,7 +711,6 @@
       "quest_points": 0
     },
     "xp_rewards": {
-      "attack": 3000,
       "agility": 3000
     }
   },
@@ -938,9 +929,7 @@
       "boostable_skills": [],
       "quest_points": 0
     },
-    "xp_rewards": {
-      "attack": 3000
-    }
+    "xp_rewards": {}
   },
   {
     "id": "Eadgar's Ruse",
@@ -1098,7 +1087,6 @@
       "quest_points": 0
     },
     "xp_rewards": {
-      "attack": 2500,
       "strength": 2500,
       "cooking": 5000,
       "fishing": 5000
@@ -1164,7 +1152,6 @@
       "quest_points": 0
     },
     "xp_rewards": {
-      "attack": 2812,
       "defence": 2812,
       "strength": 2812,
       "hitpoints": 2812,
@@ -1308,7 +1295,6 @@
       "quest_points": 0
     },
     "xp_rewards": {
-      "attack": 600,
       "defence": 600,
       "strength": 600,
       "hitpoints": 600,
@@ -1431,7 +1417,6 @@
       "quest_points": 0
     },
     "xp_rewards": {
-      "attack": 1000,
       "prayer": 2000
     }
   },
@@ -2059,7 +2044,6 @@
       "quest_points": 0
     },
     "xp_rewards": {
-      "attack": 2000,
       "magic": 1000,
       "farming": 3500
     }
@@ -2166,7 +2150,6 @@
       "quest_points": 0
     },
     "xp_rewards": {
-      "attack": 2000,
       "defence": 2000,
       "strength": 2000,
       "crafting": 2000
